@@ -1,9 +1,9 @@
-[submodule "third_party/vipe"]
-	path = third_party/vipe
+[submodule "submodules/vipe"]
+	path = submodules/vipe
 	url = https://github.com/nv-tlabs/vipe
-[submodule "third_party/gaussian-splatting"]
-	path = third_party/gaussian-splatting
+[submodule "submodules/gaussian-splatting"]
+	path = submodules/gaussian-splatting
 	url = https://github.com/graphdeco-inria/gaussian-splatting
-[submodule "third_party/Depth-Anything-V2"]
-	path = third_party/Depth-Anything-V2
+[submodule "submodules/Depth-Anything-V2"]
+	path = submodules/Depth-Anything-V2
 	url = https://github.com/DepthAnything/Depth-Anything-V2
